@@ -1,0 +1,49 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>My Dictionary Project</title>
+
+    <!-- Tailwind CDN (layout utilities only) -->
+    <script src="https://cdn.tailwindcss.com"></script>
+
+    <!-- Custom CSS -->
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<div class="main-container">
+    <h1 class="text-2xl font-bold mb-6 text-gray-800">My Dictionary</h1>
+    
+    <div class="search-area">
+        <input type="text" id="userInput" placeholder="Type a word here..." class="search-input">
+        <button id="searchBtn" class="search-button">Search</button>
+    </div>
+    <p class="text-xs text-gray-400 mt-2">Hit Enter to search quickly</p>
+
+    <div id="loadingText" style="display: none;">Looking up word...</div>
+
+    <div id="resultBox" style="display: none;">
+        <div class="word-header">
+            <div>
+                <h2 id="targetWord" class="text-3xl font-bold text-gray-900 capitalize"></h2>
+                <p id="phoneticLabel" class="text-blue-500 mt-1"></p>
+            </div>
+            <button id="audioBtn" class="bg-blue-100 text-blue-600 p-3 rounded-full hover:bg-blue-200" style="display: none;">
+                <svg width="24" height="24" viewBox="0 0 24 24" fill="none"
+                     stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+                    <polygon points="11 5 6 9 2 9 2 15 6 15 11 19 11 5"></polygon>
+                    <path d="M19.07 4.93a10 10 0 0 1 0 14.14M15.54 8.46a5 5 0 0 1 0 7.07"></path>
+                </svg>
+            </button>
+        </div>
+
+        <div id="meaningsList"></div>
+    </div>
+</div>
+
+<!-- JavaScript -->
+<script src="script.js"></script>
+</body>
+</html>
